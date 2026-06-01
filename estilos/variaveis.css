@@ -1,0 +1,23 @@
+:root {
+    --primary-purple: #7c3aed;
+    --primary-purple-dark: #6b21a8;
+    --primary-pink: #ec4899;
+    --primary-pink-light: #f472b6;
+    
+    --bg-dark: #1f1f3d;
+    --bg-dark-light: #2a2a4e;
+    --bg-light: #ffffff;
+    
+    --text-dark: #1a1a1a;
+    --text-light: #ffffff;
+    --text-gray: #6b7280;
+    --text-gray-light: #9ca3af;
+    
+    --border-color: #e5e7eb;
+    --border-color-dark: #404050;
+    
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.15);
+    --shadow-xl: 0 15px 30px rgba(0, 0, 0, 0.2);
+}

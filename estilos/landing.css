@@ -1,0 +1,134 @@
+.landing-novo {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-dark-light) 100%);
+    padding: 20px;
+    gap: 30px;
+}
+
+.landing-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.logo-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-header-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-light);
+    background: linear-gradient(90deg, var(--text-light), var(--primary-pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.landing-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    flex: 1;
+}
+
+.landing-titulo {
+    font-size: 2.5rem;
+    line-height: 1.1;
+    color: var(--text-light);
+    text-align: center;
+}
+
+.landing-titulo .highlight {
+    background: linear-gradient(90deg, var(--primary-pink), var(--primary-pink-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.landing-descricao {
+    font-size: 1rem;
+    color: var(--text-gray-light);
+    text-align: center;
+    line-height: 1.6;
+}
+
+.landing-foto {
+    width: 100%;
+    max-width: 500px;
+    height: 600px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow-xl);
+}
+
+.foto-personal {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.landing-beneficios {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 0;
+}
+
+.beneficio-card {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 1px solid var(--border-color-dark);
+    transition: all 0.3s ease;
+}
+
+.beneficio-card:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: var(--primary-pink);
+}
+
+.beneficio-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-pink), var(--primary-pink-light));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-light);
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.beneficio-info h3 {
+    font-size: 1rem;
+    color: var(--text-light);
+    margin-bottom: 5px;
+}
+
+.beneficio-info p {
+    font-size: 0.85rem;
+    color: var(--text-gray-light);
+    margin: 0;
+}
+.btn-comecar {
+    display: block;
+    width: 350px;
+    margin: 10px auto 0;
+}

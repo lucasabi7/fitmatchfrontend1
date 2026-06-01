@@ -1,0 +1,225 @@
+.auth-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-dark-light) 100%);
+    padding: 20px;
+}
+
+.auth-card {
+    background: linear-gradient(135deg, var(--bg-dark-light), #3a3a5e);
+    border-radius: 16px;
+    padding: 40px;
+    max-width: 450px;
+    width: 100%;
+    box-shadow: var(--shadow-xl);
+    color: var(--text-light);
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo-medium {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: var(--primary-pink);
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.logo-img-medium {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.auth-header h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.auth-header p {
+    color: var(--text-gray-light);
+    font-size: 0.95rem;
+}
+
+.auth-divider {
+    position: relative;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.auth-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: var(--border-color-dark);
+}
+
+.auth-divider span {
+    background-color: var(--bg-dark-light);
+    padding: 0 10px;
+    color: var(--text-gray-light);
+    font-size: 0.85rem;
+    position: relative;
+}
+
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 15px;
+    border: 2px solid var(--border-color-dark);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--text-light);
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: var(--primary-pink);
+}
+
+.auth-footer {
+    text-align: center;
+    color: var(--text-gray-light);
+    font-size: 0.95rem;
+    margin-top: 20px;
+}
+
+.auth-footer a {
+    color: var(--primary-pink);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.auth-footer a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* selecionar o tipo do usuario */
+.tipo-usuario-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.tipo-usuario-label {
+    flex: 1;
+    cursor: pointer;
+}
+
+.tipo-usuario-input {
+    display: none;
+}
+
+.tipo-usuario-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 15px;
+    border: 2px solid var(--border-color-dark);
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.03);
+    color: var(--text-light);
+    transition: all 0.3s ease;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.tipo-usuario-box i {
+    font-size: 1.8rem;
+}
+
+.tipo-usuario-input:checked + .tipo-usuario-box {
+    background: linear-gradient(135deg, var(--primary-pink), var(--primary-pink-light));
+    border-color: var(--primary-pink);
+    color: var(--text-light);
+}
+
+/* usuario com @ */
+.username-input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.username-input-group input {
+    width: 100%;
+    padding-right: 80px;
+}
+
+.username-suffix {
+    position: absolute;
+    right: 15px;
+    color: var(--text-gray-light);
+    font-weight: 600;
+    pointer-events: none;
+}
+
+/* requsiitos de senha */
+.requisitos-senha {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 0.03);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.requisito {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-gray-light);
+    transition: all 0.3s ease;
+}
+
+.requisito i {
+    width: 16px;
+    text-align: center;
+    color: #ef4444;
+}
+
+.requisito.atendido {
+    color: #10b981;
+}
+
+.requisito.atendido i {
+    color: #10b981;
+}
+
+.btn-primary:disabled {
+    background-color: var(--border-color-dark);
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.btn-primary:disabled:hover {
+    background-color: var(--border-color-dark);
+    transform: none;
+    box-shadow: none;
+}

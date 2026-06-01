@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+ 
+@import './estilos/variaveis.css';
+@import './estilos/reset.css';
+@import './estilos/tipografia.css';
+@import './estilos/container.css';
+@import './estilos/botoes.css';
+@import './estilos/formularios.css';
+@import './estilos/landing.css';
+@import './estilos/autenticacao.css';
+@import './estilos/responsivo.css';

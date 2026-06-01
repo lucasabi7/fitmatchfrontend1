@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Cadastro</title>
+</head>
+
+<body>
+
+    <div class="app-container">
+        <section class="screen active">
+            <div class="auth-container">
+
+                <div class="auth-card">
+
+                    <div class="auth-header">
+                        <div class="logo-medium">
+                            <img src="assets/logo.png" alt="FitMatch Logo" class="logo-img-medium">
+                            FitMatch
+                        </div>
+                        <h2>Crie sua conta</h2>
+                        <p>Comece sua jornada agora</p>
+                    </div>
+
+                    <!-- tipo de usuário -->
+                    <div class="tipo-usuario-container">
+                        <label class="tipo-usuario-label">
+                            <input type="radio" name="tipoUsuario" value="aluno" class="tipo-usuario-input" checked>
+                            <span class="tipo-usuario-box">
+                                <i class="fas fa-dumbbell"></i>
+                                <span>Aluno</span>
+                            </span>
+                        </label>
+
+                        <label class="tipo-usuario-label">
+                            <input type="radio" name="tipoUsuario" value="personal" class="tipo-usuario-input">
+                            <span class="tipo-usuario-box">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Personal</span>
+                            </span>
+                        </label>
+                    </div>
+
+                    <form class="auth-form" id="signupForm">
+
+                        <div class="form-group">
+                            <label>Nome completo</label>
+                            <input type="text" id="signupName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>E-mail</label>
+                            <input type="email" id="signupEmail" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Nome de usuário</label>
+                            <div class="username-input-group">
+                                <input type="text" id="signupUsername" required>
+                                <span class="username-suffix"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Senha</label>
+                            <div class="password-input-group">
+                                <input type="password" id="passwordSignup" required onkeyup="validarSenha()">
+                                <button type="button" class="toggle-password"
+                                    onclick="togglePassword('passwordSignup')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+
+                            <!-- requisitos de senha -->
+                            <div class="requisitos-senha">
+                                <div class="requisito" id="req-minimo">
+                                    <i class="fas fa-times"></i>
+                                    <span>Mínimo 8 caracteres</span>
+                                </div>
+                                <div class="requisito" id="req-maiuscula">
+                                    <i class="fas fa-times"></i>
+                                    <span>Uma letra maiúscula</span>
+                                </div>
+                                <div class="requisito" id="req-numero">
+                                    <i class="fas fa-times"></i>
+                                    <span>Um número</span>
+                                </div>
+                                <div class="requisito" id="req-especial">
+                                    <i class="fas fa-times"></i>
+                                    <span>Um caractere especial (!@#$%)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-primary" id="btnCadastrar" disabled>Cadastrar</button>
+                    </form>
+
+                    <div class="auth-divider">
+                        <span>ou</span>
+                    </div>
+
+                    <div class="social-login">
+                        <button class="social-btn google">
+                            <i class="fab fa-google"></i>
+                            Cadastrar com Google
+                        </button>
+                    </div>
+
+                    <p class="auth-footer">
+                        Já tem uma conta?
+                        <a href="login.html">Faça login</a>
+                    </p>
+                </div>
+
+                <a href="index.html"><button class="btn-back">
+                        <i class="fas fa-arrow-left"></i> Voltar
+                    </button></a>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

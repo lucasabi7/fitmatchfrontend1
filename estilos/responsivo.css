@@ -1,0 +1,26 @@
+@media (max-width: 1024px) {
+    .landing-novo {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 1.8rem; }
+    
+    .landing-titulo {
+        font-size: 2rem;
+    }
+
+    .auth-card {
+        padding: 30px 20px;
+    }
+    
+    .btn-back {
+        bottom: 20px;
+        left: 20px;
+    }
+
+    .landing-foto {
+        height: 300px;
+    }
+}
